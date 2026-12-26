@@ -41,10 +41,7 @@
 
 ### 🌐 3. Web Development Projects
 
-- Personal Portfolio Website
-- FashionHub – E-commerce Website
-- HTML & CSS Web Projects
-
+- Smart_Traffic-System
 ---
 
 ## 🤝 Connect With Me
