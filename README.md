@@ -1,50 +1,57 @@
-Hi 👋, I'm Rachit Chappa
+# Hi 👋, I'm Rachit Chappa
 
-Electronics and Communication Engineering Student | Embedded Systems & IoT Enthusiast
+### Electronics and Communication Engineering Student | VLSI & Embedded Systems Enthusiast
 
-🚀 Passionate about building innovative projects using electronics, programming and embedded technologies.
+🚀 Passionate about developing innovative solutions through VLSI design, embedded technologies, IoT, and web development.
 
 ---
 
-👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🎓 Electronics and Communication Engineering Student
+- 🔬 Exploring VLSI Design and Verilog HDL
 - 🔌 Interested in Embedded Systems and IoT
-- 💻 Exploring VLSI Design and Verilog HDL
-- 🌱 Currently learning Arduino, ESP32 and Microcontrollers
-- 🛠️ Building real-world IoT projects
-- 🎯 Goal: Become a skilled Embedded Systems Engineer
+- 💻 Learning Arduino, ESP32 and Microcontrollers
+- 🌐 Exploring Web Development
+- 🛠️ Building practical hardware and software projects
+- 🎯 Goal: Become a skilled VLSI and Embedded Systems Engineer
 
 ---
 
-🛠️ Technical Interests
+## 🛠️ Technical Skills & Interests
 
-- C Programming
-- Python
-- Arduino
-- ESP32
-- Embedded Systems
-- Internet of Things (IoT)
-- Verilog HDL
-- VLSI Design
-- HTML & CSS
+- **Programming:** C, Python, Java
+- **VLSI:** Verilog HDL, Digital Logic Design
+- **Embedded Systems:** Arduino, ESP32, Microcontrollers
+- **IoT:** Sensors, Smart Monitoring Systems
+- **Web Development:** HTML, CSS
 
 ---
 
-🚀 My Projects
+## 🚀 My Projects
 
-##Embedded Systems &iot
-- 💧 Smart Irrigation
-- 🌾 Soil Fertility Degradation Monitoring
+### 🔬 1. VLSI Projects
+
+- Traffic Light Controller with Pedestrian Crossing
+
+### 🔌 2. Embedded Systems & IoT Projects
+
+- 💧 Smart Irrigation System
+- 🌾 Soil Fertility Degradation Monitoring System (ESP32)
+
+### 🌐 3. Web Development Projects
+
+- Personal Portfolio Website
+- FashionHub – E-commerce Website
+- HTML & CSS Web Projects
 
 ---
 
-🤝 Connect With Me
+## 🤝 Connect With Me
 
-- Linkedin: https://www.linkedin.com/in/rachit-chappa-060aaa320?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 💼 LinkedIn: [Rachit Chappa](https://www.linkedin.com/in/rachit-chappa-060aaa320/)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! Feel free to explore my repositories.
 
-Keep Learning | Keep Building | Keep Growing 🚀
